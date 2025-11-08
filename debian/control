@@ -1,0 +1,13 @@
+Source: furios-device-config
+Maintainer: Bardia Moshiri <bardia@furilabs.com>
+Section: misc
+Priority: optional
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.2
+Vcs-Browser: https://github.com/furilabs/furios-device-config
+Vcs-Git: https://github.com/furilabs/furios-device-config.git
+
+Package: furios-device-config
+Architecture: all
+Depends: ${misc:Depends},
+Description: FuriOS device configuration settings schema

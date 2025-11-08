@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+
+  <schema id="io.furios.device"
+          path="/io/furios/device/">
+
+    <key name="fingerprint" type="b">
+      <summary>Fingerprint hardware available</summary>
+      <description>
+        Whether the device has a fingerprint reader / fingerprint stack enabled.
+      </description>
+      <default>false</default>
+    </key>
+
+    <key name="nfc" type="b">
+      <summary>NFC hardware available</summary>
+      <description>
+        Whether the device has NFC hardware / NFC stack enabled.
+      </description>
+      <default>false</default>
+    </key>
+
+    <key name="assistant" type="b">
+      <summary>Assistant button enabled</summary>
+      <description>
+        Whether an assistant button is available on this device.
+      </description>
+      <default>false</default>
+    </key>
+
+    <key name="gps" type="b">
+      <summary>GPS hardware available</summary>
+      <description>
+        Whether the device has GPS / GNSS hardware enabled.
+      </description>
+      <default>false</default>
+    </key>
+
+    <key name="andromeda" type="b">
+      <summary>Andromeda support enabled</summary>
+      <description>
+        Whether Andromeda is enabled.
+      </description>
+      <default>false</default>
+    </key>
+
+    <key name="usb" type="b">
+      <summary>USB features enabled</summary>
+      <description>
+        Whether USB-related features for this device profile are enabled.
+      </description>
+      <default>false</default>
+    </key>
+
+  </schema>
+</schemalist>
